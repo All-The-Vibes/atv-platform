@@ -1,0 +1,30 @@
+id: idea-to-prototype-generator
+title: "Idea to Prototype Generator — Prototype Marketplace"
+type: problem
+status: open
+description: >
+  There is no structured way to discover, curate, and act on the many ideas
+  and problems discussed across ATV community channels. Great ideas get lost
+  in chat threads and meeting notes. We need a system that continuously
+  monitors ATV channels, extracts actionable problems, catalogs them, and
+  enables rapid prototyping through an inner loop / outer loop workflow.
+  The end result is a Prototype Marketplace where the community can browse
+  problems, pick one, and build a working prototype with AI assistance.
+source:
+  channel: "GitHub Issues"
+  author: "shyamsridhar123"
+  url: "https://github.com/All-The-Vibes/atv-platform/issues/1"
+  date: "2026-02-27"
+tags:
+  - marketplace
+  - discovery
+  - curation
+  - mcp
+  - workiq
+  - ai-assisted
+votes: 1
+prototypes: []
+related_issues:
+  - "https://github.com/All-The-Vibes/atv-platform/issues/1"
+created_at: "2026-02-27T22:17:56Z"
+updated_at: "2026-03-09T20:00:00Z"

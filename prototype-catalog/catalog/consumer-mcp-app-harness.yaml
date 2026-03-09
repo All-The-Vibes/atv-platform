@@ -1,0 +1,29 @@
+id: consumer-mcp-app-harness
+title: "Consumer MCP App Harness — Extension Marketplace for M365"
+type: idea
+status: open
+description: >
+  There is no consumer-friendly harness for MCP Apps — think of an
+  extension/plugin market for M365. Today, solving complex personal
+  scheduling problems (like planning summer camps for children across
+  multiple schedules, availability, and friend groups) requires enormous
+  manual effort. An agentic app with access to calendar and email context
+  could research, plan, and coordinate automatically. We need a consumer
+  harness that makes MCP apps accessible and useful for everyday scenarios.
+source:
+  channel: "GitHub Issues"
+  author: "softwaresalt"
+  url: "https://github.com/All-The-Vibes/atv-platform/issues/3"
+  date: "2026-03-02"
+tags:
+  - mcp
+  - consumer
+  - m365
+  - agentic
+  - scheduling
+votes: 0
+prototypes: []
+related_issues:
+  - "https://github.com/All-The-Vibes/atv-platform/issues/3"
+created_at: "2026-03-02T00:00:00Z"
+updated_at: "2026-03-09T20:00:00Z"
