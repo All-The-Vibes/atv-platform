@@ -1,0 +1,147 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Prototype Catalog Entry",
+  "description": "Schema for a problem or idea entry in the ATV Prototype Marketplace catalog",
+  "type": "object",
+  "required": ["id", "title", "type", "status", "description", "source", "tags", "created_at", "updated_at"],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]+$",
+      "description": "Unique identifier (lowercase, hyphens only)"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 5,
+      "maxLength": 200,
+      "description": "Short descriptive title"
+    },
+    "type": {
+      "type": "string",
+      "enum": ["problem", "idea", "enhancement"],
+      "description": "Entry type — prefer 'problem' to focus on what needs solving"
+    },
+    "status": {
+      "type": "string",
+      "enum": ["open", "in-progress", "prototyped", "archived"],
+      "description": "Current status of the catalog entry"
+    },
+    "description": {
+      "type": "string",
+      "minLength": 20,
+      "description": "Detailed description of the problem or idea"
+    },
+    "source": {
+      "type": "object",
+      "required": ["channel", "author", "date"],
+      "properties": {
+        "channel": {
+          "type": "string",
+          "description": "ATV channel or source where this was discovered"
+        },
+        "author": {
+          "type": "string",
+          "description": "GitHub username or display name of the originator"
+        },
+        "url": {
+          "type": "string",
+          "format": "uri",
+          "description": "Link to the original discussion or source"
+        },
+        "date": {
+          "type": "string",
+          "format": "date",
+          "description": "Date when the problem/idea was first identified"
+        }
+      }
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1,
+      "description": "Categories, technologies, or domain tags"
+    },
+    "votes": {
+      "type": "integer",
+      "minimum": 0,
+      "default": 0,
+      "description": "Community vote count"
+    },
+    "prototypes": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/prototype"
+      },
+      "default": [],
+      "description": "List of prototypes built for this entry"
+    },
+    "related_issues": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "format": "uri"
+      },
+      "default": [],
+      "description": "Links to related GitHub issues"
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "When this catalog entry was created"
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "When this catalog entry was last updated"
+    }
+  },
+  "definitions": {
+    "prototype": {
+      "type": "object",
+      "required": ["id", "title", "author", "status"],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9-]+$"
+        },
+        "title": {
+          "type": "string"
+        },
+        "description": {
+          "type": "string"
+        },
+        "author": {
+          "type": "string"
+        },
+        "repo_url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "demo_url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "tech_stack": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "status": {
+          "type": "string",
+          "enum": ["draft", "demo-ready", "published"]
+        },
+        "created_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updated_at": {
+          "type": "string",
+          "format": "date-time"
+        }
+      }
+    }
+  }
+}
